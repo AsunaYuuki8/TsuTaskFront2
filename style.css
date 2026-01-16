@@ -1,0 +1,246 @@
+/* ======================== */
+/* Body და Background */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0A0C1C;
+  display: flex;
+  justify-content: flex-start;
+  position: relative;
+  height: 100vh;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ======================== */
+/* Cube Wrapper — შიდა კუბი */
+.cube-wrapper {
+  position: absolute;
+  top: 88px;
+  left: 24px;
+  width: 327px;
+  height: 780px; 
+  border-radius: 8px;
+  background: #1B1937;
+  box-shadow: 0px 20px 20px -10px #17192934;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px 0;
+}
+
+/* ======================== */
+/* 1 SECTION    :   */
+.section1 {
+  width: 327px;
+  height: 240px;
+  overflow: hidden; 
+  position: relative;
+}
+
+.section1 img {
+  width: 327px; /*100% */
+  height: 240px; /* aqac 100% tu ar chajda pic full*/
+  object-fit: cover; 
+  display: block;
+  z-index: 0;
+}
+
+/* Overlay  */
+.section1 .image-mask::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(137, 14, 185, 0.4);
+  z-index: 1;
+}
+
+/* ======================== */
+/* 2 Sectionn */
+.section2 {
+  width: 264px; /*100% */
+  height: 96px;
+  top: 368px;
+  left: 55.5px;
+  text-align: center;
+  margin-top: 16px;
+  z-index: 2;
+}
+
+.section2 h1 {
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 32px;
+  margin: 0;
+  color: #FFFFFF;
+}
+
+.section2 h1 span {
+  color: #AB5CDB; 
+}
+
+/* ======================== */
+/* 3sectionnn*/
+.section3 {
+  width: 264px;
+  height: 100px;
+  top: 480;
+  left: 55px;
+  text-align: center;
+  color: #FFFFFF;
+  opacity: 0.75;
+  margin-top: 16px;
+}
+
+.section3 p {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 25px;
+  margin: 0 0 10px 0;
+}
+
+/* ======================== */
+.section1,
+.section2,
+.section3,
+.section4,
+.section5,
+.section6 {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 16px;
+  color: #FFFFFF;
+}
+
+.section4 .number,
+.section5 .number,
+.section6 .number {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: 0px;
+}
+
+.section4 .label,
+.section5 .label,
+.section6 .label {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 25px;
+  letter-spacing: 1px;
+  text-align: center;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
+ 
+
+/* ======================== */
+/* Responsive Desktop */
+@media (min-width: 1024px) {
+  body {
+    background-color: #0A0C1C;
+  }
+
+  /* Cube wrapper აღარ გამოიყენება მთლიანად მობილური კუბის სტილით, ვამატებთ layout-left + layout-right */
+  
+  /* ======================== */
+  /* Right Side - Photo */
+  .desktop-photo {
+    position: absolute;
+    width: 540px;
+    height: 446px;
+    top: 177px;
+    left: 735px;
+    background: #AB5CDB; /* Overlay ფერი */
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    overflow: hidden;
+  }
+
+  .desktop-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* ======================== */
+  /* Left Side - Sections */
+  .desktop-sections {
+    position: absolute;
+    top: 248px;
+    left: 237px;
+    width: 403px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  /* Section2 - Heading */
+  .desktop-sections .section2 {
+    width: 403px;
+    height: 88px;
+    text-align: left;
+  }
+
+  .desktop-sections .section2 h1 {
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 32px;
+    color: #FFFFFF;
+  }
+
+  .desktop-sections .section2 h1 span {
+    color: #AB5CDB;
+  }
+
+  /* Section3 - Description */
+  .desktop-sections .section3 {
+    width: 403px;
+    height: auto;
+    color: #FFFFFF;
+    opacity: 0.75;
+  }
+
+  .desktop-sections .section3 p {
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 25px;
+    margin: 0 0 10px 0;
+  }
+
+  /* Section4,5,6 - One Row */
+  .desktop-sections .section-row {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 16px;
+  }
+
+  .desktop-sections .section-row .section4,
+  .desktop-sections .section-row .section5,
+  .desktop-sections .section-row .section6 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #FFFFFF;
+  }
+
+  .desktop-sections .section-row .number {
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  .desktop-sections .section-row .label {
+    font-size: 12px;
+    font-weight: 400;
+    text-transform: uppercase;
+    opacity: 0.6;
+    text-align: center;
+  }
+}
